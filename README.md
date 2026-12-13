@@ -2,60 +2,62 @@
 
 <p align="center"><b>Español</b>　 /　 <a href="./README-en.md">English</a></p>
 
-¡Hola! Soy **Jesús Said**. Aprendo frontend con los retos de [Frontend Mentor](https://www.frontendmentor.io/). Abro el diseño en **Penpot**, lo construyo con **HTML, CSS y JavaScript** y después dejo el mouse a un lado para probarlo con el teclado.
+Soy **Jesús Said**, desarrollador frontend en formación. Convierto diseños de [Frontend Mentor](https://www.frontendmentor.io/) en interfaces con **HTML, CSS y JavaScript**. Me interesa que funcionen en pantallas pequeñas y que se puedan usar de principio a fin con el teclado.
 
-## Elige un nivel
+## Proyectos destacados
 
-Cada tarjeta abre una demo. Puedes empezar por donde quieras.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jesusaid.github.io/testimonials-grid-section/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/grid-still.svg"><img width="100%" src="./assets/grid.svg" alt="Abrir demo 01 · Tarjetas de testimonios"></picture></a>
+      <p><strong><a href="https://github.com/JesuSaid/testimonials-grid-section#readme">Testimonios</a></strong><br>Cinco tarjetas y tres diseños con CSS Grid sobre el mismo HTML.</p>
+      <a href="https://jesusaid.github.io/testimonials-grid-section/">Demo</a> · <a href="https://github.com/JesuSaid/testimonials-grid-section/blob/main/styles.css">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jesusaid.github.io/Contact-form/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/form-still.svg"><img width="100%" src="./assets/form.svg" alt="Abrir demo 02 · Formulario de contacto"></picture></a>
+      <p><strong><a href="https://github.com/JesuSaid/Contact-form#readme">Formulario de contacto</a></strong><br>Cada error se vincula a su campo y desaparece al corregirlo.</p>
+      <a href="https://jesusaid.github.io/Contact-form/">Demo</a> · <a href="https://github.com/JesuSaid/Contact-form/blob/main/script.js">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jesusaid.github.io/Newsletter-sign-up-with-success-message/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/news-still.svg"><img width="100%" src="./assets/news.svg" alt="Abrir demo 03 · Suscripción al boletín"></picture></a>
+      <p><strong><a href="https://github.com/JesuSaid/Newsletter-sign-up-with-success-message#readme">Suscripción al boletín</a></strong><br>El foco pasa a la confirmación y vuelve al correo al cerrarla.</p>
+      <a href="https://jesusaid.github.io/Newsletter-sign-up-with-success-message/">Demo</a> · <a href="https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jesusaid.github.io/JavaScript-Resumen/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/calc-still.svg"><img width="100%" src="./assets/calc.svg" alt="Abrir demo 04 · Calculadora con historial"></picture></a>
+      <p><strong><a href="https://github.com/JesuSaid/JavaScript-Resumen#readme">Calculadora con historial</a></strong><br>Las últimas diez operaciones se conservan en <code>localStorage</code>.</p>
+      <a href="https://jesusaid.github.io/JavaScript-Resumen/">Demo</a> · <a href="https://github.com/JesuSaid/JavaScript-Resumen/blob/main/calculadora.js">Código</a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://jesusaid.github.io/testimonials-grid-section/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/grid-still.svg"><img width="49%" src="./assets/grid.svg" alt="Abrir demo 01 · Tarjetas de testimonios"></picture></a>
-  <a href="https://jesusaid.github.io/Contact-form/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/form-still.svg"><img width="49%" src="./assets/form.svg" alt="Abrir demo 02 · Formulario de contacto"></picture></a><br>
-  <a href="https://jesusaid.github.io/Newsletter-sign-up-with-success-message/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/news-still.svg"><img width="49%" src="./assets/news.svg" alt="Abrir demo 03 · Suscripción al boletín"></picture></a>
-  <a href="https://jesusaid.github.io/JavaScript-Resumen/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/calc-still.svg"><img width="49%" src="./assets/calc.svg" alt="Abrir demo 04 · Calculadora con historial"></picture></a>
-</p>
+*Los dos formularios simulan el envío en el navegador.*
+
+## Cómo trabajo
+
+- **Del diseño al código.** En Penpot reviso tipografía, colores y espaciado. Empiezo por la vista móvil y uso Flexbox y Grid para adaptar la interfaz. [Mis decisiones de maquetación](https://github.com/JesuSaid/testimonials-grid-section/blob/main/FRONTEND-BEST-PRACTICES.md)
+- **Pruebas de interfaz.** En el formulario de contacto comprobé la navegación con teclado, anchos de 320 a 1440 px y zoom al 200 % y 400 %. [Pruebas y alcance](https://github.com/JesuSaid/Contact-form#pruebas-y-alcance)
+- **Control de versiones.** Separo los cambios de estructura, estilos, validación y accesibilidad en commits de Git. Publico las demos en GitHub Pages. [Historial del formulario](https://github.com/JesuSaid/Contact-form/commits/main/)
+
+## Un error que corregí
+
+El formulario de contacto aceptaba nombres compuestos solo por espacios. El campo tenía `required`, pero el navegador consideraba que ya contenía texto. Para validar el nombre, el apellido y el mensaje, usé `trim()` antes de comprobar si quedaba texto. Así conservo lo que escribió la persona mientras corrige el campo.
+
+[Ver el cambio en GitHub](https://github.com/JesuSaid/Contact-form/commit/93d2d89619a6adb740b0148d3e413593a8215d4f) · [Probar el formulario](https://jesusaid.github.io/Contact-form/)
+
+## Lo que voy aprendiendo
+
+En mis [apuntes de JavaScript](https://github.com/JesuSaid/JavaScript-Resumen#readme) explico con ejemplos propios temas como funciones, asincronía y eventos del DOM. En la calculadora conecté el clic en `=` y la tecla <kbd>Enter</kbd> a la misma función, [`calcular()`](https://github.com/JesuSaid/JavaScript-Resumen/blob/main/calculadora.js).
 
 <details>
-<summary><b>Ver el código y lo que aprendí en cada nivel</b></summary>
+<summary><b>Reto extra · ¿Qué pasa si pulsas Tab después de suscribirte?</b></summary>
 
-- **01 · [Testimonios](https://github.com/JesuSaid/testimonials-grid-section/blob/main/styles.css)** — Con CSS Grid distribuí cinco tarjetas de tres maneras sin cambiar el HTML.
-- **02 · [Contacto](https://github.com/JesuSaid/Contact-form/blob/main/script.js)** — Al enviar el formulario vacío, aparecen todos los errores. Cada aviso desaparece en cuanto corriges su campo.
-- **03 · [Suscripción](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)** — Al cambiar de pantalla, usé `.focus()` para que puedas seguir navegando con el teclado.
-- **04 · [Calculadora](https://github.com/JesuSaid/JavaScript-Resumen/blob/main/calculadora.js)** — Guardé las últimas diez operaciones en `localStorage` para reutilizar resultados incluso después de recargar la página.
-
-</details>
-
-## Reto extra · ¿Dónde quedó el foco?
-
-En el nivel 03 envías el formulario y aparece la confirmación. Si pulsas <kbd>Tab</kbd> una vez, **¿a dónde llegas?** Abre tu respuesta.
-
-<details>
-<summary><kbd>A</kbd>　Al campo de correo</summary>
-
-Todavía no. El formulario está oculto. El foco vuelve a ese campo cuando cierras la confirmación.
-
-</details>
-
-<details>
-<summary><kbd>B</kbd>　Al botón para cerrar el mensaje</summary>
+En la [demo del boletín](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/), escribe `hola@example.com` y pulsa <kbd>Enter</kbd>. El foco pasa al título de la confirmación. Con un solo <kbd>Tab</kbd> llegas al botón para cerrarla. Pulsa <kbd>Enter</kbd> y volverás al campo de correo.
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="¡Bonus! Una vida extra para el gato."></picture>
 
-**¡Acertaste!** Al mostrar la confirmación, muevo el foco al título con `gratitudeTitle.focus()`. El botón es el siguiente elemento en el orden de navegación. Pulsa <kbd>Enter</kbd> para volver al formulario.
+[Ver cómo gestioné el foco en JavaScript](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)
 
 </details>
-
-<details>
-<summary><kbd>C</kbd>　Al título de la confirmación</summary>
-
-Casi. El título ya tiene el foco antes de pulsar <kbd>Tab</kbd>. Con `tabindex="-1"` puedo enfocarlo desde JavaScript sin añadirlo al recorrido normal del teclado.
-
-</details>
-
-[Probar el reto](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/) con `hola@example.com` · [Ver el JavaScript](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)
-
-La suscripción es una simulación y no envía correos.
-
-## Bitácora de aprendizaje
-
-En mis [apuntes de JavaScript](https://github.com/JesuSaid/JavaScript-Resumen#readme) explico lo que voy aprendiendo con ejemplos propios. En el nivel 04 me pregunté cómo hacer que un clic en `=` y la tecla <kbd>Enter</kbd> dieran el mismo resultado. Hice que ambos eventos llamaran a [`calcular()`](https://github.com/JesuSaid/JavaScript-Resumen/blob/main/calculadora.js).
