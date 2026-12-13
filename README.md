@@ -50,14 +50,3 @@ El formulario de contacto aceptaba nombres compuestos solo por espacios. El camp
 ## Lo que voy aprendiendo
 
 En mis [apuntes de JavaScript](https://github.com/JesuSaid/JavaScript-Resumen#readme) explico con ejemplos propios temas como funciones, asincronía y eventos del DOM. En la calculadora conecté el clic en `=` y la tecla <kbd>Enter</kbd> a la misma función, [`calcular()`](https://github.com/JesuSaid/JavaScript-Resumen/blob/main/calculadora.js).
-
-<details>
-<summary><b>Reto extra · ¿Qué pasa si pulsas Tab después de suscribirte?</b></summary>
-
-En la [demo del boletín](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/), escribe `hola@example.com` y pulsa <kbd>Enter</kbd>. El foco pasa al título de la confirmación. Con un solo <kbd>Tab</kbd> llegas al botón para cerrarla. Pulsa <kbd>Enter</kbd> y volverás al campo de correo.
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="¡Bonus! Una vida extra para el perrito salchicha."></picture>
-
-[Ver cómo gestioné el foco en JavaScript](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)
-
-</details>

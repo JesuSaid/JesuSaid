@@ -50,14 +50,3 @@ The contact form accepted a name made up entirely of spaces. The field had the `
 ## Learning notes
 
 In my [JavaScript notes](https://github.com/JesuSaid/JavaScript-Resumen#readme) (in Spanish), I explain functions, asynchronous programming and DOM events with examples of my own. In the calculator, both clicking `=` and pressing <kbd>Enter</kbd> call the same function, [`calcular()`](https://github.com/JesuSaid/JavaScript-Resumen/blob/main/calculadora.js).
-
-<details>
-<summary><b>Bonus round · What happens if you press Tab after signing up?</b></summary>
-
-In the [newsletter demo](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/), type `hello@example.com` and press <kbd>Enter</kbd>. Focus moves to the confirmation heading. Press <kbd>Tab</kbd> once to reach the dismiss button. Press <kbd>Enter</kbd> to return to the email field.
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="Bonus! An extra life for the dachshund."></picture>
-
-[See how I managed focus in JavaScript](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)
-
-</details>
