@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/frontend-still.svg"><img src="./assets/frontend.svg" alt="Jesús Said · Desarrollo frontend"></picture>
+# <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/frontend-still.svg"><img src="./assets/frontend.svg" alt="Jesús Said · Desarrollo frontend. Un perrito salchicha junto a la computadora al atardecer."></picture>
 
 <p align="center"><b>Español</b>　 /　 <a href="./README-en.md">English</a></p>
 
@@ -56,7 +56,7 @@ En mis [apuntes de JavaScript](https://github.com/JesuSaid/JavaScript-Resumen#re
 
 En la [demo del boletín](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/), escribe `hola@example.com` y pulsa <kbd>Enter</kbd>. El foco pasa al título de la confirmación. Con un solo <kbd>Tab</kbd> llegas al botón para cerrarla. Pulsa <kbd>Enter</kbd> y volverás al campo de correo.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="¡Bonus! Una vida extra para el gato."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="¡Bonus! Una vida extra para el perrito salchicha."></picture>
 
 [Ver cómo gestioné el foco en JavaScript](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)
 

@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/frontend-still.svg"><img src="./assets/frontend.svg" alt="Jesús Said · Frontend development"></picture>
+# <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/frontend-still.svg"><img src="./assets/frontend.svg" alt="Jesús Said · Frontend development. A dachshund by the computer at sunset."></picture>
 
 <p align="center"><a href="./README.md">Español</a>　 /　 <b>English</b></p>
 
@@ -56,7 +56,7 @@ In my [JavaScript notes](https://github.com/JesuSaid/JavaScript-Resumen#readme) 
 
 In the [newsletter demo](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/), type `hello@example.com` and press <kbd>Enter</kbd>. Focus moves to the confirmation heading. Press <kbd>Tab</kbd> once to reach the dismiss button. Press <kbd>Enter</kbd> to return to the email field.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="Bonus! An extra life for the cat."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/bonus-still.svg"><img src="./assets/bonus.svg" width="290" alt="Bonus! An extra life for the dachshund."></picture>
 
 [See how I managed focus in JavaScript](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message/blob/main/script.js)
 
